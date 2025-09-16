@@ -1,0 +1,83 @@
+Project Summary: Jio Hotstar User Behavior Analysis
+This project aimed to understand user behavior on Jio Hotstar using data-driven analysis, predictive modeling, and business insights to improve engagement, retention, and personalization.
+
+📊 1. Data Analysis & Visualization
+Explored user data using pandas for initial insights.
+
+Peak Viewing Hours: Evening (6–10 PM) had the highest watch durations.
+
+Genre Trends:
+
+Drama & Action were popular during evenings.
+
+Kids content peaked in the afternoon.
+
+Device Usage:
+
+Premium users mostly used TVs.
+
+Free users preferred mobiles.
+
+Viewer Category vs Engagement: Premium users had longer watch sessions.
+
+🤖 2. AI/ML Modeling
+🔹 Linear Regression:
+Goal: Predict watch duration.
+
+Result: R² Score improved to 0.86 after realistic feature engineering.
+
+🔹 Classification Models:
+Subscribed User Prediction:
+
+Logistic Regression Accuracy: 0.73
+
+Decision Tree Accuracy: 0.72
+
+Weekly vs One-Time Viewers:
+
+Decision Tree Accuracy: 0.60
+
+Improved using features like total_sessions and avg_watch_time.
+
+🔹 Recommendation System:
+Used collaborative filtering to suggest genres for users.
+
+Personalized based on similar user behavior and past preferences.
+
+📈 3. Behavioral Insights
+Recommendation Effect: Users with personalized recommendations had higher retention.
+
+Language Preference by Region: Hindi in North India, Telugu in South.
+
+Sports Events (IPL): Spikes in watch time during IPL weeks confirmed engagement surge.
+
+💼 4. Business Impact Reporting
+📍 Prime-Time Content: Releasing premium content during 6–10 PM increases engagement.
+
+📱 Device-Specific Content Length:
+
+Long-form for TV users.
+
+Short-form or clips for mobile users.
+
+🌍 Regional Promotions: Bundle offers based on language and region (e.g., Tamil content in Tamil Nadu).
+
+📌 Conclusion
+Realistic data design and feature engineering improved model accuracy.
+
+ML models helped in predicting user behavior and improving personalization.
+
+Data insights supported targeted content strategies, boosting retention and satisfaction.
+
+📊 Final Deliverables Include:
+Cleaned dataset (CSV)
+
+Jupyter Notebook (code + plots)
+
+Summary Report (PDF/Slides)
+
+Dashboards (matplotlib/seaborn-based)
+
+ML Model Performance Reports
+
+Business Recommendations Document

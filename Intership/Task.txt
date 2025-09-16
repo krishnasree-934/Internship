@@ -1,0 +1,39 @@
+## Project Title: Jio + Hotstar Data Science & ML Insights
+Project Description:
+This project involves analyzing synthetic viewer data from Disney+ Hotstar to uncover behavioral patterns, content preferences, and business insights using Data Science and Machine Learning techniques.
+
+Interns will work on cleaning and analyzing user data, building ML models for content recommendation and subscription prediction, and delivering strategic insights that support business decisions like content planning, device optimization, and user engagement strategies.
+
+1. Load and Explore User Data (CSV/JSON/Python-based)
+
+Begin by importing necessary Python libraries such as pandas, numpy, and json. Load the dataset using pd.read_csv() or pd.read_json() based on the file type. Perform a quick exploration using .head(), .info(), .describe(), and .isnull().sum() to understand the structure, missing values, and types of data. Create a data dictionary to understand the meaning of each column. This step sets the foundation for cleaning and deeper analysis.
+
+
+
+# Tasks & Deliverables:
+Data Analysis & Visualization
+Load and explore user data (CSV/JSON/Python-based)
+Visualize peak viewing hours using histograms and line plots
+Analyze content-type (genre) trends by time slots
+Examine device usage distribution across viewer categories
+Create dashboards for weekly reports (Matplotlib/Seaborn)
+
+## AI/ML Modeling
+Apply Linear Regression to predict user watch time or subscription conversion
+
+Use Classification Models (Logistic Regression / Decision Trees) to identify:
+>> Users likely to subscribe
+>>Weekly vs one-time viewers
+Build a simple content recommendation system using collaborative filtering
+
+## Behavioral Insights
+Analyze the effect of recommendations on user retention
+Study language preferences region-wise to suggest content localization
+Investigate viewership spikes during sports events (e.g., IPL)
+
+## Business Impact Reporting
+Provide actionable insights for:
+>>>Prime-time content release
+>>>Device-specific content length
+>>>Regional promotions & bundling
+Write a final project summary & presentation with conclusions and visuals
